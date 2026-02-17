@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout con Grid, Flex y Float</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-grid">
+    <header class="header">
+      <h1>Layout CSS: Grid + Flex + Float</h1>
+      <p>Ejemplo práctico de las tres técnicas en una sola página.</p>
+    </header>
+
+    <aside class="sidebar">
+      <h2>Menú</h2>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Proyectos</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="cards-flex">
+        <article class="card">Flex Item 1</article>
+        <article class="card">Flex Item 2</article>
+        <article class="card">Flex Item 3</article>
+      </section>
+
+      <section class="float-section">
+        <img src="imagen/tu-foto.jpeg" alt="Tu foto" class="comment-pic">
+        <h2>Sección con Float</h2>
+        <p>
+          En esta parte la imagen usa <strong>float: left</strong> para que el texto la rodee.
+          Es una técnica clásica, útil en casos de contenido editorial.
+        </p>
+        <p>
+          Aunque hoy se usa más Grid y Flex para maquetación general, float sigue siendo válido
+          para flujos de texto alrededor de imágenes.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Footer en Grid - 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
