@@ -60,42 +60,39 @@ body {
   gap: 16px;
 }
 
-/* FLEX: tarjetas en fila adaptable */
+/* FLEX: tarjetas */
 .cards-flex {
   display: flex;
-  gap: 12px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
 .card {
   flex: 1 1 180px;
-  background: #ffffff;
+  background: #687586;
   border-radius: 12px;
   padding: 18px;
-  border: 1px solid #dbe2f0;
+  border: 1px solid #0f398d;
   font-weight: 600;
   text-align: center;
+  color: white;
 }
 
-/* FLOAT: imagen con texto rodeando */
+/* FLOAT */
 .float-section {
-  background: #ffffff;
+  background: #d75959;
   border-radius: 12px;
   padding: 16px;
-  border: 1px solid #dbe2f0;
+  border: 1px solid #555d6e;
 }
 
 .float-section img {
   float: left;
-  width: 260px;
+  width: 450px;
   max-width: 100%;
   height: auto;
   margin: 0 14px 10px 0;
   border-radius: 10px;
-}
-
-.comment-pic {
-  display: block;
 }
 
 .float-section::after {
@@ -106,16 +103,40 @@ body {
 
 .footer {
   grid-area: footer;
-  background: #1c2330;
+  background: #1f2e49;
   color: #fff;
   text-align: center;
   padding: 14px;
   border-radius: 12px;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-  .layout-grid {
+/* ======================
+TABLET
+====================== */
+
+@media (max-width: 900px){
+
+  .layout-grid{
+    grid-template-columns: 200px 1fr;
+  }
+
+  .card{
+    flex: 1 1 45%;
+  }
+
+  .float-section img{
+    width: 250px;
+  }
+
+}
+
+/* ======================
+CELULAR
+====================== */
+
+@media (max-width: 768px){
+
+  .layout-grid{
     grid-template-columns: 1fr;
     grid-template-areas:
       "header"
@@ -124,9 +145,34 @@ body {
       "footer";
   }
 
-  .float-section img {
+  .cards-flex{
+    flex-direction: column;
+  }
+
+  .card{
+    width: 100%;
+  }
+
+  .float-section img{
     float: none;
     width: 100%;
-    margin: 0 0 12px 0;
+    margin: 0 0 15px 0;
   }
+
+}
+
+/* ======================
+CELULAR PEQUEÑO
+====================== */
+
+@media (max-width:480px){
+
+  .header h1{
+    font-size:20px;
+  }
+
+  .sidebar{
+    text-align:center;
+  }
+
 }

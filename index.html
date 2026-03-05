@@ -6,46 +6,91 @@
   <title>Layout con Grid, Flex y Float</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="layout-grid">
-    <header class="header">
-      <h1>Layout CSS: Grid + Flex + Float</h1>
-      <p>2026 sera el mejor año para los de ADSO</p>   
-    </header>
 
-    <aside class="sidebar">
-      <h2>Menú</h2>
+<body>
+
+<div class="layout-grid">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Layout CSS: Grid + Flex + Float</h1>
+    <p>2026 será el mejor año para los de ADSO</p>
+  </header>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Menú</h2>
+
+    <nav>
       <ul>
         <li><a href="#">Inicio</a></li>
         <li><a href="#">Servicios</a></li>
         <li><a href="#">Proyectos</a></li>
         <li><a href="#">Contacto</a></li>
       </ul>
-    </aside>
+    </nav>
 
-    <main class="main-content">
-      <section class="cards-flex">
-        <article class="card"> 1 <P> FLOAT</P> tecnica original para que el elmento se acomode a la izquierda o derecha del contenedor, permitiendo que el texto lo rodee. Es útil para imágenes o elementos que necesitan flotar dentro de un bloque de texto.</article>
-        <article class="card"> 2 <p>FLEXBOX</p> sistemade lauyoud unidimensional: organiza elementos en una sola dirección (horizontal o vertical) de forma flexible.</article>
-        <article class="card"> 3<p>GRID</p> sistema de maquetación bidimensional: organiza elementos en filas y columnas, permitiendo un control más preciso del diseño.</article>
-      </section>
-      <section class="float-section">
-        <img src="imagen/tu-foto.jpeg" alt="Tu foto" class="comment-pic">
-        <h2>Sección con Float</h2>
-        <p>
-          En esta parte la imagen usa <strong>float: left</strong> para que el texto la rodee.
-          Es una técnica clásica, útil en casos de contenido editorial.
-        </p>
-        <p>
-          Aunque hoy se usa más Grid y Flex para maquetación general, float sigue siendo válido
-          para flujos de texto alrededor de imágenes.
-        </p>
-      </section>
-    </main>
+  </aside>
 
-    <footer class="footer">
-      <p>Footer en Grid-Flexbox-Float - 2026</p>
-    </footer>
-  </div>
+  <!-- CONTENIDO -->
+  <main class="main-content">
+
+    <!-- FLEXBOX -->
+    <section class="cards-flex">
+
+      <article class="card">
+        <h3>1. FLOAT</h3>
+        <p>
+          Técnica clásica para posicionar elementos a la izquierda o derecha,
+          permitiendo que el texto rodee la imagen o el elemento.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>2. FLEXBOX</h3>
+        <p>
+          Sistema de layout unidimensional que organiza elementos
+          en una sola dirección: fila o columna.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>3. GRID</h3>
+        <p>
+          Sistema de maquetación bidimensional que organiza
+          contenido en filas y columnas.
+        </p>
+      </article>
+
+    </section>
+
+    <!-- FLOAT -->
+    <section class="float-section">
+
+      <img src="imagen/tu-foto.jpeg" alt="Foto de perfil" class="comment-pic">
+
+      <h2>Sección con Float</h2>
+
+      <p>
+        En esta parte la imagen usa <strong>float: left</strong> para que el texto
+        rodee la imagen. Es una técnica clásica usada en diseño editorial.
+      </p>
+
+      <p>
+        Aunque hoy se utilizan más <strong>Grid</strong> y <strong>Flexbox</strong>
+        para la maquetación moderna, float sigue siendo útil en algunos casos.
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Layout con Grid, Flexbox y Float - ADSO 2026</p>
+  </footer>
+
+</div>
+
 </body>
 </html>
