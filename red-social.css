@@ -436,8 +436,10 @@ body {
 .post-image {
   width: 100%;
   display: block;
-  max-height: 400px;
-  object-fit: cover;
+  max-height: 500px;
+  object-fit: contain;
+  object-position: center;
+  background: #f0f2f5;
 }
 
 .post-actions {
