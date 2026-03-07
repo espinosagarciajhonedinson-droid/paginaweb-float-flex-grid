@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConnectHub - Red Social</title>
+  <link rel="stylesheet" href="red-social.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <h1 class="logo">ConnectHub</h1>
+    <input type="text" placeholder="🔍 Buscar personas, posts..." class="search-bar">
+    <div class="nav-links">
+      <a href="#">Inicio</a>
+      <a href="#">Mensajes</a>
+      <a href="#">Notificaciones</a>
+      <a href="#">Mi Perfil</a>
+    </div>
+  </div>
+</nav>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<div class="main-container">
+
+  <!-- SIDEBAR IZQUIERDO -->
+  <aside class="sidebar-left">
+    <div class="profile-card">
+      <img src="imagen/tu-foto.jpeg" alt="Perfil" class="profile-pic">
+      <h3>Tu Nombre</h3>
+      <p class="subtitle">@tunombre</p>
+      <button class="btn-primary">Editar Perfil</button>
+    </div>
+
+    <div class="menu-section">
+      <h4>Menú</h4>
+      <ul>
+        <li><a href="#">📰 Inicio</a></li>
+        <li><a href="#">👥 Amigos</a></li>
+        <li><a href="#">📸 Fotos</a></li>
+        <li><a href="#">💬 Grupos</a></li>
+        <li><a href="#">⭐ Guardados</a></li>
+        <li><a href="#">⚙️ Configuración</a></li>
+      </ul>
+    </div>
+
+    <div class="trending-section">
+      <h4>Tendencias</h4>
+      <div class="trending-item">#DesarrolloWeb</div>
+      <div class="trending-item">#TecnologĂ­a</div>
+      <div class="trending-item">#Programación</div>
+    </div>
+  </aside>
+
+  <!-- FEED CENTRAL -->
+  <main class="feed">
+    
+    <!-- CREAR POST -->
+    <div class="create-post">
+      <img src="imagen/tu-foto.jpeg" alt="Tu foto" class="feed-pic">
+      <input type="text" placeholder="¿Qué estás pensando?" class="post-input">
+      <button class="btn-post">Publicar</button>
+    </div>
+
+    <!-- POST 1 -->
+    <article class="post">
+      <div class="post-header">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <div class="post-info">
+          <h4>Juan Espinosa</h4>
+          <p class="post-time">Hace 2 horas</p>
+        </div>
+      </div>
+
+      <div class="post-content">
+        <p>¡Acabo de terminar mi primer proyecto con Grid, Flexbox y Float! 🎉 Fue muy divertido aprender CSS avanzado.</p>
+      </div>
+
+      <img src="imagen/tu-foto.jpeg" alt="Post image" class="post-image">
+
+      <div class="post-actions">
+        <button>👍 Me gusta (23)</button>
+        <button>💬 Comentar (5)</button>
+        <button>↗️ Compartir</button>
+      </div>
+
+      <div class="comments-section">
+        <div class="comment">
+          <img src="imagen/tu-foto.jpeg" alt="Usuario">
+          <div class="comment-content">
+            <h5>María López</h5>
+            <p>¡Excelente trabajo! Sigue así 💪</p>
+          </div>
+        </div>
+        <div class="comment">
+          <img src="imagen/tu-foto.jpeg" alt="Usuario">
+          <div class="comment-content">
+            <h5>Carlos García</h5>
+            <p>Muy buena estructura. ¿Usaste Grid?</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- POST 2 -->
+    <article class="post">
+      <div class="post-header">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <div class="post-info">
+          <h4>Ana Martínez</h4>
+          <p class="post-time">Hace 4 horas</p>
+        </div>
+      </div>
+
+      <div class="post-content">
+        <p>Iniciando el bootcamp de desarrollo web. ¡Emocionada de aprender junto a ustedes! 🚀</p>
+      </div>
+
+      <div class="post-actions">
+        <button>👍 Me gusta (45)</button>
+        <button>💬 Comentar (12)</button>
+        <button>↗️ Compartir</button>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- SIDEBAR DERECHO -->
+  <aside class="sidebar-right">
+    <div class="suggestions">
+      <h4>Personas que quizás conoces</h4>
+      
+      <div class="suggestion-card">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <h5>Pedro Sánchez</h5>
+        <p>5 amigos en común</p>
+        <button class="btn-secondary">Agregar</button>
+      </div>
+
+      <div class="suggestion-card">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <h5>Laura Rodríguez</h5>
+        <p>12 amigos en común</p>
+        <button class="btn-secondary">Agregar</button>
+      </div>
+
+      <div class="suggestion-card">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <h5>David Torres</h5>
+        <p>8 amigos en común</p>
+        <button class="btn-secondary">Agregar</button>
+      </div>
+    </div>
+
+    <div class="ads-section">
+      <h4>Eventos cercanos</h4>
+      <div class="event-card">
+        <h5>Meetup de Desarrollo Web</h5>
+        <p>📅 15 de Marzo</p>
+        <p>📍 Centro Tecnológico</p>
+        <button class="btn-secondary">Interesado</button>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2026 ConnectHub - Red Social. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
