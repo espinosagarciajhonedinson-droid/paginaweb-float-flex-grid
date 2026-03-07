@@ -577,6 +577,13 @@ body {
   background: #d0d2d7;
 }
 
+.suggestion-card .btn-secondary:hover,
+.suggestion-card .btn-secondary:active,
+.suggestion-card .btn-secondary:focus-visible {
+  background: #1877f2;
+  color: #ffffff;
+}
+
 .event-card {
   padding: 12px;
   border: 1px solid #e5e5e5;
