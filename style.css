@@ -148,6 +148,7 @@ CELULAR
   .cards-flex{
     flex-direction: column;
     flex-wrap: nowrap;
+    gap: 16px;
   }
 
   .card{
@@ -157,6 +158,7 @@ CELULAR
     font-size: 15px;
     line-height: 1.6;
     text-align: center;
+    display: block;
   }
 
   .card p{
