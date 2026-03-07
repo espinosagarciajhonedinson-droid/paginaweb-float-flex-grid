@@ -71,6 +71,78 @@ body {
   color: #1877f2;
 }
 
+/* HAMBURGUESA */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  gap: 6px;
+  margin-left: 10px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #1877f2;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* MENÚ MOBILE */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #fff;
+  width: 200px;
+  flex-direction: column;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  z-index: 99;
+  transform: translateY(-100%);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.mobile-menu.active {
+  transform: translateY(0);
+  opacity: 1;
+  display: flex;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #65676b;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.mobile-menu a:hover {
+  background: #f0f2f5;
+  color: #1877f2;
+}
+
+.mobile-menu a:last-child {
+  border-bottom: none;
+}
+
 /* ==================== MAIN CONTAINER ==================== */
 .main-container {
   display: grid;
@@ -489,6 +561,7 @@ body {
   .navbar-container {
     flex-wrap: wrap;
     padding: 10px 12px;
+    position: relative;
   }
 
   .logo {
@@ -501,15 +574,14 @@ body {
     max-width: none;
   }
 
-  .nav-links {
-    width: 100%;
-    gap: 12px;
-    margin-top: 10px;
-    order: 3;
+  /* MOSTRAR HAMBURGUESA EN MOBILE */
+  .hamburger {
+    display: flex;
   }
 
-  .nav-links a {
-    font-size: 13px;
+  /* OCULTAR NAV DESKTOP */
+  .nav-links {
+    display: none;
   }
 
   .create-post {
@@ -553,6 +625,10 @@ body {
 
 /* ==================== MOBILE PEQUEÑO ==================== */
 @media (max-width: 480px) {
+  .navbar {
+    position: sticky;
+  }
+
   .navbar-container {
     padding: 8px;
     gap: 8px;
@@ -568,13 +644,17 @@ body {
     font-size: 12px;
   }
 
-  .nav-links {
-    gap: 8px;
+  .hamburger {
+    display: flex;
   }
 
-  .nav-links a {
-    font-size: 12px;
-    padding: 4px;
+  .mobile-menu {
+    width: 180px;
+  }
+
+  .mobile-menu a {
+    padding: 12px 14px;
+    font-size: 14px;
   }
 
   .feed {
