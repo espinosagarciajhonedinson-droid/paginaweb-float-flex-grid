@@ -147,9 +147,30 @@ CELULAR
 
   .cards-flex{
     flex-direction: column;
+    flex-wrap: nowrap;
   }
 
   .card{
+    flex: 0 0 auto;
+    width: 100%;
+    padding: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .card p{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    width: 100%;
+  }
+
+  .card h3{
+    margin-top: 0;
+    font-size: 18px;
+  }
+
+  .float-section{
     width: 100%;
   }
 
@@ -157,6 +178,16 @@ CELULAR
     float: none;
     width: 100%;
     margin: 0 0 15px 0;
+  }
+
+  .float-section h2{
+    margin-top: 0;
+    font-size: 18px;
+  }
+
+  .float-section p{
+    font-size: 14px;
+    line-height: 1.5;
   }
 
 }
