@@ -109,7 +109,7 @@ body {
   top: 100%;
   right: 0;
   background: #fff;
-  width: 200px;
+  width: 250px;
   flex-direction: column;
   border-radius: 0 0 8px 8px;
   box-shadow: 0 4px 6px rgba(0,0,0,0.15);
@@ -117,6 +117,8 @@ body {
   transform: translateY(-100%);
   opacity: 0;
   transition: all 0.3s ease;
+  max-height: 80vh;
+  overflow-y: auto;
 }
 
 .mobile-menu.active {
@@ -125,22 +127,92 @@ body {
   display: flex;
 }
 
+/* PERFIL EN MOBILE */
+.mobile-profile {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid #e5e5e5;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.mobile-profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.mobile-profile-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.mobile-profile-info p {
+  font-size: 12px;
+  opacity: 0.9;
+  margin: 2px 0 0 0;
+}
+
+/* DIVISOR EN MENÚ */
+.mobile-menu-divider {
+  height: 1px;
+  background: #e5e5e5;
+  margin: 4px 0;
+}
+
+/* NOTIFICACIONES Y MENSAJES */
+.notification-item,
+.message-item {
+  position: relative;
+  text-decoration: none;
+  color: #65676b;
+  padding: 14px 16px;
+  font-size: 15px;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notification-item:hover,
+.message-item:hover {
+  background: #f0f2f5;
+  color: #1877f2;
+}
+
+.notification-badge,
+.message-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  background: #e41e3f;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: auto;
+}
+
 .mobile-menu a {
   text-decoration: none;
   color: #65676b;
   padding: 14px 16px;
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: none;
   font-size: 15px;
   transition: all 0.3s;
+  display: block;
 }
 
 .mobile-menu a:hover {
   background: #f0f2f5;
   color: #1877f2;
-}
-
-.mobile-menu a:last-child {
-  border-bottom: none;
 }
 
 /* ==================== MAIN CONTAINER ==================== */
@@ -577,11 +649,33 @@ body {
   /* MOSTRAR HAMBURGUESA EN MOBILE */
   .hamburger {
     display: flex;
+    margin-left: auto;
   }
 
   /* OCULTAR NAV DESKTOP */
   .nav-links {
     display: none;
+  }
+
+  .mobile-menu {
+    width: 280px;
+  }
+
+  .mobile-profile {
+    padding: 14px 16px;
+  }
+
+  .mobile-profile-pic {
+    width: 48px;
+    height: 48px;
+  }
+
+  .mobile-profile-info h4 {
+    font-size: 14px;
+  }
+
+  .mobile-profile-info p {
+    font-size: 12px;
   }
 
   .create-post {
@@ -642,19 +736,43 @@ body {
     min-width: 120px;
     padding: 8px 12px;
     font-size: 12px;
+    order: 3;
+    width: 100%;
+    margin-top: 8px;
   }
 
   .hamburger {
     display: flex;
+    order: 2;
   }
 
   .mobile-menu {
-    width: 180px;
+    width: 100%;
+    border-radius: 0;
+    max-width: 100vw;
   }
 
+  .mobile-profile {
+    padding: 12px 14px;
+  }
+
+  .mobile-profile-pic {
+    width: 44px;
+    height: 44px;
+  }
+
+  .notification-item,
+  .message-item,
   .mobile-menu a {
     padding: 12px 14px;
     font-size: 14px;
+  }
+
+  .notification-badge,
+  .message-badge {
+    min-width: 18px;
+    height: 18px;
+    font-size: 10px;
   }
 
   .feed {
