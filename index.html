@@ -3,94 +3,366 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Layout con Grid, Flex y Float</title>
-  <link rel="stylesheet" href="style.css">
+  <title>ConnectHub - Red Social</title>
+  <link rel="stylesheet" href="red-social.css">
 </head>
 
 <body>
 
-<div class="layout-grid">
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <h1 class="logo">ConnectHub</h1>
+    <input type="text" placeholder="🔍 Buscar personas, posts..." class="search-bar">
+    
+    <!-- MENÚ HAMBURGUESA -->
+    <button class="hamburger" id="hamburger-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
-  <!-- HEADER -->
-  <header class="header">
-    <h1>Layout CSS: Grid + Flex + Float</h1>
-    <p>2026 será el mejor año para los de ADSO</p>
-  </header>
+    <!-- NAV LINKS DESKTOP -->
+    <div class="nav-links" id="nav-links">
+      <a href="#">🏠 Inicio</a>
+      <a href="#">💬 Mensajes</a>
+      <a href="#">🔔 Notificaciones</a>
+      <a href="#">👤 Mi Perfil</a>
+    </div>
+  </div>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <h2>Menú</h2>
+  <!-- MENÚ DESPLEGABLE MOBILE -->
+  <div class="mobile-menu" id="mobile-menu">
+    <!-- PERFIL EN MOBILE -->
+    <div class="mobile-profile">
+      <img src="imagen/tu-foto.jpeg" alt="Perfil" class="mobile-profile-pic">
+      <div class="mobile-profile-info">
+        <h4>Tu Nombre</h4>
+        <p>@tunombre</p>
+      </div>
+    </div>
 
-    <nav>
+    <div class="mobile-menu-divider"></div>
+
+    <!-- NOTIFICACIONES -->
+    <div class="mobile-notifications">
+      <a href="#" class="notification-item">
+        <span class="notification-badge">3</span>
+        🔔 Notificaciones
+      </a>
+    </div>
+
+    <!-- MENSAJES -->
+    <div class="mobile-messages">
+      <a href="#" class="message-item">
+        <span class="message-badge">5</span>
+        💬 Mensajes
+      </a>
+    </div>
+
+    <div class="mobile-menu-divider"></div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <a href="#">🏠 Inicio</a>
+    <a href="#">👥 Amigos</a>
+    <a href="#">📸 Fotos</a>
+    <a href="#">💬 Grupos</a>
+    <a href="#">⭐ Guardados</a>
+
+    <div class="mobile-menu-divider"></div>
+
+    <!-- OPCIONES -->
+    <a href="#">⚙️ Configuración</a>
+    <a href="#">📋 Editar Perfil</a>
+    <a href="#">🚪 Cerrar Sesión</a>
+  </div>
+</nav>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<div class="main-container">
+
+  <!-- SIDEBAR IZQUIERDO -->
+  <aside class="sidebar-left">
+    <div class="profile-card">
+      <img src="imagen/tu-foto.jpeg" alt="Perfil" class="profile-pic">
+      <h3>Tu Nombre</h3>
+      <p class="subtitle">@tunombre</p>
+      <button class="btn-primary">Editar Perfil</button>
+    </div>
+
+    <div class="menu-section">
+      <h4>Menú</h4>
       <ul>
-        <li><a href="#">Inicio</a></li>
-        <li><a href="#">Servicios</a></li>
-        <li><a href="#">Proyectos</a></li>
-        <li><a href="#">Contacto</a></li>
+        <li><a href="#">📰 Inicio</a></li>
+        <li><a href="#">👥 Amigos</a></li>
+        <li><a href="#">📸 Fotos</a></li>
+        <li><a href="#">💬 Grupos</a></li>
+        <li><a href="#">⭐ Guardados</a></li>
+        <li><a href="#">⚙️ Configuración</a></li>
       </ul>
-    </nav>
+    </div>
 
+    <div class="trending-section">
+      <h4>Tendencias</h4>
+      <div class="trending-item">#DesarrolloWeb</div>
+      <div class="trending-item">#TecnologĂ­a</div>
+      <div class="trending-item">#Programación</div>
+    </div>
   </aside>
 
-  <!-- CONTENIDO -->
-  <main class="main-content">
+  <!-- FEED CENTRAL -->
+  <main class="feed">
+    
+    <!-- CREAR POST -->
+    <div class="create-post">
+      <img src="imagen/tu-foto.jpeg" alt="Tu foto" class="feed-pic">
+      <input type="text" placeholder="¿Qué estás pensando?" class="post-input">
+      <button class="btn-post">Publicar</button>
+    </div>
 
-    <!-- FLEXBOX -->
-    <section class="cards-flex">
+    <!-- POST 1 -->
+    <article class="post">
+      <div class="post-header">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <div class="post-info">
+          <h4>Jhon Espinosa</h4>
+          <p class="post-time">Hace 2 horas</p>
+        </div>
+      </div>
 
-      <article class="card">
-        <h3>1. FLOAT</h3>
-        <p>
-          Técnica clásica para posicionar elementos a la izquierda o derecha,
-          permitiendo que el texto rodee la imagen o el elemento.
-        </p>
-      </article>
+      <div class="post-content">
+        <p>¡Acabo de terminar mi primer proyecto con Grid, Flexbox y Float! 🎉 Fue muy divertido aprender CSS avanzado.</p>
+      </div>
 
-      <article class="card">
-        <h3>2. FLEXBOX</h3>
-        <p>
-          Sistema de layout unidimensional que organiza elementos
-          en una sola dirección: fila o columna.
-        </p>
-      </article>
+      <img src="imagen/tu-foto.jpeg" alt="Post image" class="post-image">
 
-      <article class="card">
-        <h3>3. GRID</h3>
-        <p>
-          Sistema de maquetación bidimensional que organiza
-          contenido en filas y columnas.
-        </p>
-      </article>
+      <div class="post-actions">
+        <button>👍 Me gusta (23)</button>
+        <button>💬 Comentar (5)</button>
+        <button>↗️ Compartir</button>
+      </div>
 
-    </section>
+      <div class="comments-section">
+        <div class="comment">
+          <img src="imagen/tu-foto.jpeg" alt="Usuario">
+          <div class="comment-content">
+            <h5>María López</h5>
+            <p>¡Excelente trabajo! Sigue así 💪</p>
+          </div>
+        </div>
+        <div class="comment">
+          <img src="imagen/tu-foto.jpeg" alt="Usuario">
+          <div class="comment-content">
+            <h5>Carlos García</h5>
+            <p>Muy buena estructura. ¿Usaste Grid?</p>
+          </div>
+        </div>
+      </div>
+    </article>
 
-    <!-- FLOAT -->
-    <section class="float-section">
+    <!-- POST 2 -->
+    <article class="post">
+      <div class="post-header">
+        <img src="imagen/tu-foto.jpeg" alt="Usuario">
+        <div class="post-info">
+          <h4>Ana Martínez</h4>
+          <p class="post-time">Hace 4 horas</p>
+        </div>
+      </div>
 
-      <img src="imagen/tu-foto.jpeg" alt="Foto de perfil" class="comment-pic">
+      <div class="post-content">
+        <p>Iniciando el bootcamp de desarrollo web. ¡Emocionada de aprender junto a ustedes! 🚀</p>
+      </div>
 
-      <h2>Sección con Float</h2>
+      <div class="post-actions">
+        <button>👍 Me gusta (45)</button>
+        <button>💬 Comentar (12)</button>
+        <button>↗️ Compartir</button>
+      </div>
+    </article>
 
-      <p>
-        En esta parte la imagen usa <strong>float: left</strong> para que el texto
-        rodee la imagen. Es una técnica clásica usada en diseño editorial.
-      </p>
+    <!-- POST 3 -->
+    <article class="post">
+      <div class="post-header">
+        <img src="imagen/nilo2.jpg" alt="Usuario">
+        <div class="post-info">
+          <h4>Luis García</h4>
+          <p class="post-time">Hace 1 hora</p>
+        </div>
+      </div>
 
-      <p>
-        Aunque hoy se utilizan más <strong>Grid</strong> y <strong>Flexbox</strong>
-        para la maquetación moderna, float sigue siendo útil en algunos casos.
-      </p>
+      <div class="post-content">
+        <p>Mi identificación profesional lista para los nuevos proyectos 📋✨ ¡Listos para nuevos desafíos!</p>
+      </div>
 
-    </section>
+      <img src="imagen/carnet.png" alt="Post image" class="post-image">
+
+      <div class="post-actions">
+        <button>👍 Me gusta (18)</button>
+        <button>💬 Comentar (3)</button>
+        <button>↗️ Compartir</button>
+      </div>
+
+      <div class="comments-section">
+        <div class="comment">
+          <img src="imagen/nilo.jpg" alt="Usuario">
+          <div class="comment-content">
+            <h5>Sofía Ruiz</h5>
+            <p>¡Se ve increíble! Mucho éxito en tus proyectos 🎯</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- POST 4 -->
+    <article class="post">
+      <div class="post-header">
+        <img src="imagen/nevado.jpg" alt="Usuario">
+        <div class="post-info">
+          <h4>Miguel Torres</h4>
+          <p class="post-time">Hace 30 minutos</p>
+        </div>
+      </div>
+
+      <div class="post-content">
+        <p>Especificaciones de aluminio premium para la nueva línea de productos 🏭💼 Calidad garantizada!</p>
+      </div>
+
+      <img src="imagen/spesfidemaluminio.png" alt="Post image" class="post-image">
+
+      <div class="post-actions">
+        <button>👍 Me gusta (32)</button>
+        <button>💬 Comentar (8)</button>
+        <button>↗️ Compartir</button>
+      </div>
+
+      <div class="comments-section">
+        <div class="comment">
+          <img src="imagen/tu-foto.jpeg" alt="Usuario">
+          <div class="comment-content">
+            <h5>Roberto Díaz</h5>
+            <p>Excelente especificación técnica. ¿Dónde puedo contactarte?</p>
+          </div>
+        </div>
+        <div class="comment">
+          <img src="imagen/tu-foto.jpeg" alt="Usuario">
+          <div class="comment-content">
+            <h5>Patricia Gómez</h5>
+            <p>Nos interesa para nuestro proyecto 👍</p>
+          </div>
+        </div>
+      </div>
+    </article>
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <p>Layout con Grid, Flexbox y Float - ADSO 2026</p>
-  </footer>
+  <!-- SIDEBAR DERECHO -->
+  <aside class="sidebar-right">
+    <div class="suggestions">
+      <h4>Personas que quizás conoces</h4>
+      
+      <div class="suggestion-card">
+        <img src="imagen/DILANN.jpeg" alt="Usuario">
+        <h5>Dilann Espinosa</h5>
+        <p>5 amigos en común</p>
+        <button class="btn-secondary">Agregar</button>
+      </div>
+
+      <div class="suggestion-card">
+        <img src="imagen/HIJOS.jpeg" alt="Usuario">
+        <h5>Violet Espinosa</h5>
+        <p>12 amigos en común</p>
+        <button class="btn-secondary">Agregar</button>
+      </div>
+
+      <div class="suggestion-card">
+        <img src="imagen/JAEL.jpeg" alt="Usuario">
+        <h5>Jael García</h5>
+        <p>8 amigos en común</p>
+        <button class="btn-secondary">Agregar</button>
+      </div>
+    </div>
+
+    <div class="ads-section">
+      <h4>Eventos cercanos</h4>
+      <div class="event-card">
+        <h5>Meetup de Desarrollo Web</h5>
+        <p>📅 15 de Marzo</p>
+        <p>📍 Centro Tecnológico</p>
+        <button class="btn-secondary">Interesado</button>
+      </div>
+    </div>
+  </aside>
 
 </div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2026 ConnectHub - Red Social. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+  // Menú Hamburguesa
+  const hamburgerBtn = document.getElementById('hamburger-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  hamburgerBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    mobileMenu.classList.toggle('active');
+    hamburgerBtn.classList.toggle('active');
+  });
+
+  // Cerrar menú cuando se hace click en un link o elemento del menú
+  const menuLinks = mobileMenu.querySelectorAll('a');
+  const notificationItem = mobileMenu.querySelector('.notification-item');
+  const messageItem = mobileMenu.querySelector('.message-item');
+
+  const closeMenu = () => {
+    mobileMenu.classList.remove('active');
+    hamburgerBtn.classList.remove('active');
+  };
+
+  menuLinks.forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  if (notificationItem) {
+    notificationItem.addEventListener('click', closeMenu);
+  }
+
+  if (messageItem) {
+    messageItem.addEventListener('click', closeMenu);
+  }
+
+  // Cerrar menú cuando se hace click fuera del menú
+  document.addEventListener('click', function(e) {
+    if (!mobileMenu.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+      mobileMenu.classList.remove('active');
+      hamburgerBtn.classList.remove('active');
+    }
+  });
+
+  // Cerrar menú cuando se hace scroll
+  window.addEventListener('scroll', function() {
+    mobileMenu.classList.remove('active');
+    hamburgerBtn.classList.remove('active');
+  });
+
+  // Efecto interactivo en las notificaciones y mensajes
+  if (notificationItem) {
+    notificationItem.addEventListener('click', function(e) {
+      e.preventDefault();
+      alert('📬 Tienes 3 notificaciones nuevas');
+    });
+  }
+
+  if (messageItem) {
+    messageItem.addEventListener('click', function(e) {
+      e.preventDefault();
+      alert('💬 Tienes 5 mensajes nuevos');
+    });
+  }
+</script>
 
 </body>
 </html>
